@@ -1,0 +1,11 @@
+task_rank,pr_hyperlink,fix_commit,base_commit,issue_hyperlink
+1,https://github.com/square/moshi/pull/948,ae8b62b3ee7bb8609a24f384f02163606043e022,dbed99d71b48a74ec33ec8a7abf363431719ea1a,https://github.com/square/moshi/issues/338
+2,https://github.com/square/moshi/pull/1010,d25abb1ee59d9d540fb13d72a2e648f019526b38,3c0e3edff3b03c455a1f4c70652c6c58d0dbed7c,https://github.com/square/moshi/issues/1009
+3,https://github.com/square/moshi/pull/987,092175ae90e747f77c4b4018a22bcbabf34d587c,ac789070e8e7cee88fa35ad6c01ddb7d8fd5cfdb,https://github.com/square/moshi/issues/983
+4,https://github.com/square/moshi/pull/976,4f1c8a5eda6f78c17b7117ae511aaf717c4fe4ef,6acebfaca6131740f12bf3adf059c2a5b71e3dba,https://github.com/square/moshi/issues/975
+5,https://github.com/square/moshi/pull/1442,cdcf0da4ee260b72d7e1ea2be691a568e03720b3,751e8219e992a9aecd286aac830fef81da790baa,
+6,https://github.com/square/moshi/pull/1246,f17e7c2584936c3f40be6d62c9359749ac996ebc,5ce092857acb1e66e3142736c3ee34b5acce15ed,
+7,https://github.com/square/moshi/pull/1080,1edcb77f76b04c8dc86dc3410c00dfaae22b3f75,0c85eae34af00ecbee46beaa5b25fb4af00fb9f2,
+8,https://github.com/square/moshi/pull/1311,3bc47519abb950dc09d8a0786e0bb05744c73f4d,935f8b872a038a09cc0cd88d3c426933672e0266,
+9,https://github.com/square/moshi/pull/1287,156b1f03656891d87f6b8d3bdd0fff2650fa9b8b,7f1e7e229e5c58506d9d11ded2605750d43aae22,
+10,https://github.com/square/moshi/pull/1168,6eb65908e0eb710d6bf80747ae5c68e485fbffdd,7462d32d9d44c7c090c655ba8d8bf807da87624e,
